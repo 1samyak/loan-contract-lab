@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "currency": "USD",
+  "minor_scale": 2,
+  "principal_minor": 10000,
+  "annual_rate_bps": 1200,
+  "origination_date": "2025-01-30",
+  "periods": 3,
+  "date_policy": "anchor_day",
+  "day_count": "monthly_12",
+  "rounding": "half_up",
+  "payment_policy": "fixed_installment_final_trueup",
+  "installment_minor": 3400
+}

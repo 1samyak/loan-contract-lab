@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "currency": "INR",
+  "minor_scale": 2,
+  "principal_minor": 30000,
+  "annual_rate_bps": 1200,
+  "origination_date": "2024-01-31",
+  "periods": 3,
+  "date_policy": "end_of_month",
+  "day_count": "actual_365_fixed",
+  "rounding": "half_even",
+  "payment_policy": "equal_principal",
+  "installment_minor": null
+}
